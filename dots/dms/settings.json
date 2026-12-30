@@ -29,11 +29,11 @@
         "focusedWindow"
       ],
       "centerWidgets": [
-        "music",
         "clock",
         "weather"
       ],
       "rightWidgets": [
+        "music",
         "systemTray",
         "clipboard",
         {
@@ -200,5 +200,11 @@
   "iconThemePerMode": true,
   "iconThemeDark": "Papirus-Dark",
   "iconThemeLight": "Papirus-Light",
-  "iconFolderRecolor": true
+  "iconFolderRecolor": true,
+  "audioVisualizerEnabled": false,
+  "dashOptions": {
+    "media": {
+      "lyrics": false
+    }
+  }
 }
