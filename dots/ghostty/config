@@ -15,7 +15,6 @@ gtk-titlebar = false
 gtk-single-instance = true
 confirm-close-surface = false
 unfocused-split-opacity = 0.7
-unfocused-split-fill = #44464f
 
 # Cursor
 cursor-style = block
@@ -37,6 +36,6 @@ keybind = ctrl+minus=decrease_font_size:1
 keybind = ctrl+zero=reset_font_size
 keybind = shift+enter=text:\n
 
-# Colours that follow your wallpaper. DMS writes this theme with matugen.
+# Colours that follow your DMS theme. DMS writes this theme with matugen.
 # The leading "?" means Ghostty starts fine before the file exists.
 config-file = ?themes/dankcolors
