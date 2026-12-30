@@ -204,7 +204,10 @@
   "audioVisualizerEnabled": false,
   "dashOptions": {
     "media": {
-      "lyrics": false
+      "lyrics": false,
+      "artStyle": "rounded",
+      "waveProgress": false
     }
-  }
+  },
+  "batteryPopoutPowerStyle": "segments"
 }
