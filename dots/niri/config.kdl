@@ -13,6 +13,7 @@ include "/usr/share/kansora/dots/niri/kansora.kdl"
 
 // 2. Files generated and managed by DMS (Dux) from its settings UI
 include optional=true "dms/alttab.kdl"
+include optional=true "dms/animations.kdl"
 include optional=true "dms/binds.kdl"
 include optional=true "dms/colors.kdl"
 include optional=true "dms/layout.kdl"
