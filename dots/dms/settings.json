@@ -192,5 +192,9 @@
     }
   ],
   "mouseAccelProfile": "flat",
-  "touchpadClickMethod": "clickfinger"
+  "touchpadClickMethod": "clickfinger",
+  "blurWallpaperOnOverview": true,
+  "lockBeforeSuspend": true,
+  "powerMenuGridLayout": true,
+  "powerActionConfirm": false
 }
