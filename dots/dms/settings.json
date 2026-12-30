@@ -196,5 +196,9 @@
   "blurWallpaperOnOverview": true,
   "lockBeforeSuspend": true,
   "powerMenuGridLayout": true,
-  "powerActionConfirm": false
+  "powerActionConfirm": false,
+  "iconThemePerMode": true,
+  "iconThemeDark": "Papirus-Dark",
+  "iconThemeLight": "Papirus-Light",
+  "iconFolderRecolor": true
 }
